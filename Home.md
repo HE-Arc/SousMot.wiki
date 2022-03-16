@@ -9,3 +9,4 @@ Welcome to the SousMot wiki!
 ## Content
 
 - [Cahier des charges (fr)](Cahier-des-charges)
+- [Spécificications détaillées](Specifications-detailles)
