@@ -31,7 +31,6 @@ Les joueurs ne sont pas obligés de créer un compte pour créer une partie. Ils
 ### Secondaires
 - Dictionnaires personalisés
 - Historique des parties (relation N à N)
-    - Victoire - Défaite contre un utilisateur
     - Victoire - Défaite total et par mode
     - Mots découverts en solo
 - Multi-langue
