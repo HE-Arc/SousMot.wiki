@@ -1,6 +1,6 @@
 ## How to create a runit service for daphne
 
-:warning: If you aren't using the server provided by the HE-Arc, you might need to change thing. 
+:warning: If you aren't using the server provided by the HE-Arc, you might need to change thing. Good luck !
 
 1. Install daphne via your package manager
 ```
@@ -39,7 +39,7 @@ sudo chmod +x /etc/service/daphne/run
 ```bash
 sudo sv restart daphne
 ```
-6. Voilà ! It should work now 
+6. Voilà ! It should works now 
 
 ### Notes
 
