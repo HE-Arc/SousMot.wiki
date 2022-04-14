@@ -1,4 +1,4 @@
-:warning: **If you aren't using the server provided by the HE-Arc, you might need to change thing. Good luck !**
+:warning: **If you aren't using the server provided by the HE-Arc, you might need to change thing. Good luck !** :warning:
 
 ## How to create a runit service for daphne
 
